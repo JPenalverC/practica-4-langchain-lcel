@@ -16,3 +16,9 @@ __pycache__/
 # Archivos temporales del sistema
 .DS_Store
 Thumbs.db
+
+# Base de datos local de conversaciones
+historial.db
+historial.db-journal
+historial.db-wal
+historial.db-shm
